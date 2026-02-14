@@ -1,0 +1,202 @@
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+.container {
+  width: 1240px;
+  margin: 0px auto;
+  padding: 0px 20px;
+}
+
+body {
+  margin: 0px;
+  background-color: rgb(11, 6, 173);
+}
+
+.list {
+  list-style-type: none;
+  padding-left: 0;
+  padding-bottom: 20px;
+  padding-top: 20px;
+  justify-content: center;
+  text-decoration-line: none;
+  display: flex;
+  gap: 30px;
+  margin-top: 20px;
+  margin: 0px;
+}
+
+.ba {
+  text-decoration-line: none;
+  color: white;
+}
+
+.anora {
+  color: white;
+}
+.p {
+  width: 250px;
+  color: white;
+  margin-left: 50px;
+}
+
+.a {
+  color: white;
+}
+.card {
+  display: flex;
+  margin-top: 20px;
+}
+
+.sa {
+  display: flex;
+  margin-top: 20px;
+}
+
+.card-box {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+.an {
+  border-radius: 10px;
+  box-shadow: 20px 10px 20px black;
+}
+
+.mamo {
+  box-shadow: 20px 10px 20px rgb(178, 178, 195);
+  border-radius: 180px;
+}
+
+.bth {
+  display: flex;
+}
+
+.hh {
+  color: white;
+}
+
+.bgf {
+  box-shadow: 20px 10px 20px rgb(187, 187, 215);
+  border-radius: 150px;
+}
+.bgf:hover {
+  transform: scale(1.1);
+  transition-duration: 1s;
+}
+
+.mamo:hover {
+  transform: scale(1.1);
+  transition-duration: 1s;
+}
+
+.akaa:hover {
+  transform: scale(1.1);
+  transition-duration: 1s;
+}
+
+.fgfr:hover {
+  transform: scale(1.1);
+  transition-duration: 1s;
+}
+
+.akaa {
+  box-shadow: 20px 10px 20px rgb(187, 187, 215);
+  border-radius: 150px;
+}
+
+.sinim {
+  box-shadow: 20px 10px 20px rgb(187, 187, 215);
+  border-radius: 150px;
+}
+
+.ngj {
+  display: flex;
+}
+
+.fgfr {
+  margin-top: 50px;
+  display: flex;
+}
+
+.akam {
+  margin-top: 50px;
+  display: flex;
+}
+
+.bgy {
+  display: flex;
+}
+
+.bgh {
+  display: flex;
+}
+
+.ism1 {
+  color: white;
+  font-size: 18px;
+}
+.ism2 {
+  color: orange;
+}
+.btn1 {
+  background-color: orange;
+  width: 80px;
+  border-radius: 8px;
+  padding: 5px;
+}
+.btn1:hover {
+  background-color: white;
+}
+.btn2 {
+  width: 120px;
+  border-radius: 8px;
+  padding: 5px;
+}
+.btn2:hover {
+  background-color: orange;
+}
+.ism3 {
+  color: white;
+}
+.pop1 {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  background-color: dimgray;
+  width: 400px;
+  border-radius: 20px;
+  margin-top: 40px;
+}
+.klonm {
+  display: flex;
+  gap: 200px;
+  align-items: center;
+}
+.forpo {
+  margin-top: 20px;
+}
+
+.loyha {
+  border-radius: 50px;
+}
+.df {
+  color: white;
+}
+.jiju {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 40px;
+}
+
+.fre {
+  transition: transform 0.4s linear;
+}
+
+.fre:hover {
+  transform: translateY(-10px);
+}
